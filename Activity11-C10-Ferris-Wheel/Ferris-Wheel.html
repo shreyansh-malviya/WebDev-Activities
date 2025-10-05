@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        :root{
+            --height: 300px;
+            --width: 300px;
+        }
+        body{
+            position: relative;
+        }
+        .boxes{
+            height: calc(var(--height) / 7);
+            width: calc(var(--width) / 7);
+            border: 1px solid green;
+            animation: rotatebox 8s linear infinite;
+        }
+        .circle{
+            height: var(--height);
+            width: var(--width);
+            border-radius: 50%;
+            border: 5px solid black;
+            margin-left: 30px;
+            margin-top: 30px;
+            position: absolute;
+        }
+        
+        #invisible{
+            /* border: 1px solid black; */
+            border-radius: 50%;
+            height: var(--height);
+            width: var(--width);
+            display: flex;
+            margin-top: 52px;
+            margin-left: 30px;
+            position: relative;
+            position: absolute;
+            animation: rotate 8s linear infinite;
+
+        }
+        #box1{
+            position: absolute;
+            left: 43%;
+            top: -8%;
+        }
+        #box2{
+            position: absolute;
+            top:15%;
+            left:0%;
+        }
+        #box3{
+            position: absolute;
+            top:15%;
+            right:0%;
+        }
+        #box4{
+            position: absolute;
+            bottom:15%;
+            right:0%;
+        }
+        #box5{
+            position: absolute;
+            bottom:15%;
+            left:0%;
+        }
+        #box6{
+            position: absolute;
+            left: 43%;
+            bottom: -8%;
+        }
+        @keyframes rotate{
+            0% {
+                transform: rotate(0deg);
+            }
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+        @keyframes rotatebox{
+            0% {
+                transform: rotate(-0deg);
+                background-color: blue;
+            }
+            50% {
+                transform: rotate(-180deg);
+                background-color: red;
+            }
+            100% {
+                transform: rotate(-360deg);
+                background-color: blue;
+            }
+        }
+        #lineCircle{
+            height: 300px;
+            width: 300px;
+            /* border: 4px solid black; */
+            position: absolute;
+            padding: 4px;
+            top: 30px;
+            left: 30px;
+            animation: rotate 8s linear infinite;
+        }
+        .line{
+            width: 305px;
+            height: 4px;
+            border-radius: 25%;
+            right: 0px;
+            background-color: black;
+            position: absolute;
+        }
+        #line1{
+            top: 150px;
+        }
+        #line2{
+            top: 150px;
+            transform: rotate(60deg);
+        }
+        #line3{
+            top: 150px;
+            transform: rotate(120deg);
+        }
+        
+
+    </style>
+</head>
+<body>
+    <div class="circle">
+    </div>
+
+    <div id="lineCircle">
+        <div class="line" id="line1"></div>
+        <div class="line" id="line2"></div>
+        <div class="line" id="line3"></div>
+    </div>
+
+    <div id="invisible">
+        <div class="boxes" id="box1"></div>
+        <div class="boxes" id="box2"></div>
+        <div class="boxes" id="box3"></div>
+        <div class="boxes" id="box4"></div>
+        <div class="boxes" id="box5"></div>
+        <div class="boxes" id="box6"></div>
+    </div>
+</body>
+</html>

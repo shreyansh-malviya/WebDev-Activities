@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            display:grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            height: 80vh;    
+            width: 95vw;
+            margin: auto; 
+            gap: 15px;   
+            object-fit: cover;  
+        }
+        .images{
+            object-fit: cover;
+            /* border: 2px solid green; */
+            height: 100%;
+            width: 100%;
+            border-radius: 8px;
+            
+        }
+        .images:hover{
+            box-shadow: 0 4px 8px black;
+            transition: 0.5s;
+        }
+        h1{
+            margin-left: 20px;
+        }
+        @media(max-width: 768px) and (min-width:480px){
+        .container{
+            grid-template-columns: 1fr 1fr;
+            height: 300vh;
+        }
+        }
+        @media(max-width: 480px){
+            .container{
+            grid-template-columns: 1fr;
+            height: 500vh;
+        }
+        }
+    </style>
+</head>
+<body>
+    <h1>Dog Gallery</h1>
+    <div class = "container">
+        <img src="Assets/img2.jpg" alt="" class="images" id="img2"></img>
+        <img src="Assets/img3.webp" alt="" class="images" id="img3"></img>
+        <img src="Assets/img5.jpg" alt="" class="images" id="img5"></img>
+        <img src="Assets/img1.webp" alt="" class="images" id="img1"></img>
+        <img src="Assets/img4.webp" alt="" class="images" id="img4"></img>
+        <img src="Assets/img6.jpg" alt="" class="images" id="img6"></img>
+        <img src="Assets/img7.jpg" alt="" class="images" id="img7"></img>
+        <img src="Assets/img8.avif" alt="" class="images" id="img8"></img>
+        <img src="Assets/img9.jpg" alt="" class="images" id="img9"></img>
+    </div>
+</body>
+</html>

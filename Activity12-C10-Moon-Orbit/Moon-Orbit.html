@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: black;
+            display:flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .container{
+            height: 300px;
+            width: 300px;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: space-evenly;
+            animation: rotate 8s linear infinite;
+            /* animation-name: box-animation;
+            animation-duration: 04s;
+            animation-fill-mode: forwards;
+            animation-iteration-count: infinite; */
+        }
+        .boxes{
+            border-radius: 50%;
+            box-shadow: 0 0 10px lightblue;
+        }
+        #moon{
+            background-color: white;
+            height: 30px;
+            width: 30px;
+            position: absolute;
+            right: 10px
+        }
+        #earth{
+            background-color: lightblue;
+            height: 100px;
+            width: 100px;
+            position: absolute;
+
+        }
+        @keyframes rotate{
+            from {
+                transform: rotate(0deg);
+            }
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        
+    </style>
+</head>
+<body>
+    <div class="container">
+        
+        <div class="boxes" id="earth"></div>
+        <div class="boxes" id="moon"></div>
+    </div>
+</body>
+</html>
